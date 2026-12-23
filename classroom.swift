@@ -5,5 +5,6 @@ marks[2]=100
 for mark in marks{
 	print("\(mark) ")
 }
+print(marks)
 
 print("highest Makrs:\(marks.max()!)\nlowest Marks:\(marks.min()!)")
